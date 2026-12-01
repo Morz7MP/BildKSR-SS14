@@ -1,0 +1,43 @@
+- type: entity
+  parent: [ DrinkBaseMaterialMetal, DrinkBase, DrinkVisualsFill ]
+  id: Vedro
+  name: Vedro
+  description: Vedro
+  components:
+  - type: Edible
+    utensil: Spoon
+  - type: Sprite
+    sprite: KSR/Vedro.rsi
+  - type: Item
+    size: Large
+    shape:
+    - 0,0,2,2
+  - type: Solution
+    solution:
+      maxVol: 360 #три литра
+  - type: Clothing
+    sprite: KSR/Vedro.rsi
+    slots:
+    - HEAD
+    quickEquip: false
+    clothingVisuals:
+      head:
+      - state: equipped-HELMET
+  - type: SolutionTransfer
+    transferAmount: 120
+    maxTransferAmount: 360
+    minTransferAmount: 60
+  - type: SpillWhenWorn
+    solution: drink
+  - type: SolutionContainerVisuals
+    maxFillLevels: 3
+    inHandsFillBaseName: null
+  - type: Tag
+    tags:
+      - Bucket
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.98
+        Slash: 0.97
+        Piercing: 0.99
