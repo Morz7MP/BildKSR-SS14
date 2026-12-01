@@ -145,6 +145,9 @@ ent-Okno = Окно
 ent-DerevanayStena = Деревянная стена
     .desc = Стена из качественных досок.
 
+ent-Vedro = Ведро
+    .desc = Стальное ведро.
+
 ArmaturniKarkas-craft = Хороший арматурный каркас из стали для заливки бетоном.
 
 Okno-craft = Обычное окно.
