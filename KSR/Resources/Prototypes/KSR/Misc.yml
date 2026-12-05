@@ -44,6 +44,32 @@
 
 - type: entity
   parent: BaseItem
+  id: Kamen
+  name: Kamen
+  description: Kamen
+  components:
+  - type: Sprite
+    sprite: KSR/Kamni.rsi
+    layers:
+    - state: icon
+  - type: Item
+    size: Small
+    shape:
+    - 0,0,0,0
+  - type: MeleeWeapon
+    attackRate: 1.3
+    damage:
+      types:
+        Blunt: 3
+    soundHit:
+      collection: MetalThud
+  - type: DamageOtherOnHit
+    damage:
+      types:
+        Blunt: 2
+
+- type: entity
+  parent: BaseItem
   id: Sement
   name: Sement
   description: Sement
