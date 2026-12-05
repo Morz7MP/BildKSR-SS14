@@ -1,0 +1,48 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "full"
+        },
+		{
+            "name": "fullpolov"
+        },
+        {
+            "name": "jelbetonaywalls0",
+            "directions": 4
+        },
+        {
+            "name": "jelbetonaywalls1",
+            "directions": 4
+        },
+        {
+            "name": "jelbetonaywalls2",
+            "directions": 4
+        },
+        {
+            "name": "jelbetonaywalls3",
+            "directions": 4
+        },
+        {
+            "name": "jelbetonaywalls4",
+            "directions": 4
+        },
+        {
+            "name": "jelbetonaywalls5",
+            "directions": 4
+        },
+        {
+            "name": "jelbetonaywalls6",
+            "directions": 4
+        },
+        {
+            "name": "jelbetonaywalls7",
+            "directions": 4
+        }
+    ]
+}
