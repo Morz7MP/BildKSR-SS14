@@ -2,7 +2,7 @@
   parent: BaseStructureFullTile
   id: ArmaturniKarkas
   description: ArmaturniKarkas-craft
-  graph: ArmaturniKarkas
+  graph: JelBetonayStena
   targetNode: ArmaturniKarkas
   conditions:
   - !type:TileNotBlocked
@@ -24,6 +24,16 @@
   description: DerevanayStena-craft
   graph: DerevanayStena
   targetNode: DerevanayStena
+  conditions:
+  - !type:TileNotBlocked
+    failIfSpace: false
+
+- type: construction
+  parent: BaseStructureFullTile
+  id: JelBetonayStena
+  description: JelBetonayStena-craft
+  graph: JelBetonayStena
+  targetNode: JelBetonayStena
   conditions:
   - !type:TileNotBlocked
     failIfSpace: false
