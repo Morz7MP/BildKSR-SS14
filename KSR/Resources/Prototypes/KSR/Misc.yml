@@ -41,3 +41,34 @@
         Blunt: 0.98
         Slash: 0.97
         Piercing: 0.99
+
+- type: entity
+  parent: BaseItem
+  id: Sement
+  name: Sement
+  description: Sement
+  components:
+  - type: Sprite
+    sprite: KSR/Sement.rsi
+    layers:
+    - state: icon
+  - type: Item
+    size: Large
+    shape:
+    - 0,0,4,3
+  - type: MultiHandedItem
+  - type: HeldSpeedModifier
+    walkModifier: 1.0
+    sprintModifier: 0.6
+  - type: Stack
+    stackType: Sement
+    count: 1
+
+- type: stack
+  id: Sement
+  name: stack-sement
+  icon:
+    sprite: KSR/Sement.rsi
+    state: icon
+  spawn: Sement
+  maxCount: 1
