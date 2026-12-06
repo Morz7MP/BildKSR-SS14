@@ -89,6 +89,12 @@
   components:
   - type: Sprite
     sprite: KSR/Okno.rsi
+    layers:
+    - state: full
+  - type: Icon
+    sprite: KSR/Okno.rsi
+    layers:
+    - state: full
   - type: Damageable
     damageModifierSet: GlassMod
   - type: Appearance
